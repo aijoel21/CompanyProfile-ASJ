@@ -6,12 +6,16 @@
 <title>CV Adhyasta Sylva Jaya | Rehabilitasi Hutan & Reklamasi Pascatambang</title>
 <meta name="description" content="CV Adhyasta Sylva Jaya: mitra solusi kehutanan berkelanjutan di Kalimantan Timur. Rehabilitasi hutan, reklamasi pascatambang, mangrove, pembibitan dan geotagging.">
 <meta name="theme-color" content="#0a1a33">
+<link rel="canonical" href="https://adhyastasylvajaya.com/">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://adhyastasylvajaya.com/">
 <meta property="og:title" content="CV Adhyasta Sylva Jaya">
-<meta property="og:description" content="Memulihkan hutan, membangun masa depan. Kalimantan Timur.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"CV Adhyasta Sylva Jaya","logo":"logo.png","telephone":"+6282125253335","email":"adhyastasylvajaya@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Jl. Padat Karya Gg. Sa'aludin RT.48 Blok A No. 10, Loa Bakung","addressLocality":"Samarinda","addressRegion":"Kalimantan Timur","addressCountry":"ID"}}</script>
+<meta property="og:description" content="Menghijaukan lahan, menjaga keberlanjutan. Kalimantan Timur.">
+<meta property="og:image" content="https://adhyastasylvajaya.com/foto/hero/1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"CV Adhyasta Sylva Jaya","url":"https://adhyastasylvajaya.com/","logo":"https://adhyastasylvajaya.com/logo.png","email":"adhyastasylvajaya@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Jl. Padat Karya Gg. Sa'aludin RT.48 Blok A No. 10, Loa Bakung","addressLocality":"Samarinda","addressRegion":"Kalimantan Timur","addressCountry":"ID"}}</script>
 <link rel="preload" as="image" href="foto/hero/1.jpg" media="(min-width:961px)">
 <link rel="preload" as="image" href="foto/hero/1-m.jpg" media="(max-width:960px)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -91,7 +95,8 @@ nav a.btn{opacity:1;color:var(--navy);padding:10px 20px}
 .alt{background:#eef1f7}
 .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.pc{min-height:340px;border-radius:10px;padding:22px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.pc{min-height:340px;border-radius:10px;padding:22px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,26,51,.18)}
 .pc:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,51,.1),rgba(10,26,51,.93) 72%),var(--im) center 35%/cover,var(--fb);z-index:0}
 .pc>*{position:relative}
 .pc .circ{width:46px;height:46px;border-radius:50%;background:var(--navy);border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);margin-bottom:12px}
@@ -185,8 +190,7 @@ footer{background:var(--navy);color:#b4c0d6;padding:56px 0 0;font-size:.86rem}
 footer h4{color:#fff;font:600 .95rem 'Playfair Display',serif;margin:0 0 14px}
 footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 .fb{border-top:1px solid rgba(255,255,255,.1);padding:18px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.78rem}
-.top{position:fixed;right:18px;bottom:76px;width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:var(--gold);font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:15}.top.show,.wa.show{opacity:1;pointer-events:auto}
-.wa{position:fixed;right:18px;bottom:18px;z-index:15;opacity:0;pointer-events:none;transition:opacity .3s;background:#25d366;color:#052e16;font-weight:700;padding:12px 20px;border-radius:99px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:.88rem}
+.top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:var(--gold);font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:15}.top.show{opacity:1;pointer-events:auto}
 @media(max-width:960px){
  #tgl{display:block}
  nav ul{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--navy);align-items:stretch;border-bottom:1px solid rgba(212,169,74,.25)}
@@ -241,15 +245,15 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}footer a{te
   <div class="hdots" id="hdots"></div>
  </div>
  <div class="wrap">
- <div class="eb">Solusi kehutanan berkelanjutan</div>
- <h1>Memulihkan Hutan,<br>Membangun <em>Masa Depan.</em></h1>
+ <div class="eb">Mitra Rehabilitasi Hutan & Reklamasi</div>
+ <h1>Menghijaukan Lahan,<br>Menjaga <em>Keberlanjutan.</em></h1>
  <p>Mitra strategis rehabilitasi hutan, reklamasi pascatambang, dan pembibitan di Kalimantan Timur untuk perusahaan dan instansi pemerintah.</p>
  <div class="btns"><a class="btn" href="#tentang">Tentang Kami →</a><a class="btn o" href="#proyek">Portofolio Proyek</a></div>
  <div class="stats">
   <div><svg class="ic"><use href="#i-cal"/></svg><p style="margin:0"><b>2018</b><span>Tahun berdiri</span></p></div>
   <div><svg class="ic"><use href="#i-doc"/></svg><p style="margin:0"><b id="sN">22</b><span>Pekerjaan tercatat</span></p></div>
-  <div><svg class="ic"><use href="#i-pin"/></svg><p style="margin:0"><b>3.999 Ha</b><span>Geotagging tanaman DAS</span></p></div>
-  <div><svg class="ic"><use href="#i-users"/></svg><p style="margin:0"><b>6</b><span>Mitra korporasi & instansi</span></p></div>
+  <div><svg class="ic"><use href="#i-pin"/></svg><p style="margin:0"><b>3.991 Ha</b><span>Geotagging tanaman DAS</span></p></div>
+  <div><svg class="ic"><use href="#i-users"/></svg><p style="margin:0"><b>7</b><span>Mitra korporasi & instansi</span></p></div>
  </div>
 </div></div>
 
@@ -270,28 +274,28 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}footer a{te
 <section id="layanan" class="alt"><div class="wrap">
  <div class="hd"><div><div class="eb">Layanan Kami</div><h2 style="margin:0">Beragam Layanan. Satu Komitmen.</h2></div><a class="btn d" href="#kontak">Konsultasi →</a></div>
  <div class="cards">
-  <div class="pc rv" style="--im:var(--img-1);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-leaf"/></svg></div><h3>Rehabilitasi DAS</h3><p>Pengawasan dan penanaman rehabilitasi DAS untuk perusahaan tambang dan BPDASHL.</p><small>KBLI 02409 · Lihat proyek →</small></div>
-  <div class="pc rv" style="--im:var(--img-2);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-seed"/></svg></div><h3>Penanaman & Pemeliharaan RHL</h3><p>Rencana teknis, penanaman (P0), dan pemeliharaan (P1) hingga ribuan hektar.</p><small>KBLI 02409 · Lihat proyek →</small></div>
-  <div class="pc rv" style="--im:var(--img-3);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-pick"/></svg></div><h3>Reklamasi Pascatambang</h3><p>Penanaman, pemeliharaan, dan penilaian keberhasilan reklamasi area bekas tambang.</p><small>KBLI 09900 · Lihat proyek →</small></div>
-  <div class="pc rv" style="--im:var(--img-4);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-wave"/></svg></div><h3>Pemulihan Mangrove</h3><p>Penanaman dan pemulihan ekosistem mangrove bersama Taman Nasional Kutai.</p><small>Pupuk Kaltim · Lihat proyek →</small></div>
-  <div class="pc rv" style="--im:var(--img-5);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-leaf"/></svg></div><h3>Pembibitan & Perbenihan</h3><p>Bibit kehutanan, hortikultura, dan kebun benih Gaharu bersertifikat 1 Ha.</p><small>KBLI 02140 · Lihat sertifikat →</small></div>
-  <div class="pc rv" style="--im:var(--img-6);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-map"/></svg></div><h3>Geotagging & GIS</h3><p>Pemetaan dan geotagging 100% tanaman rehabilitasi dengan dukungan tim GIS.</p><small>Indominco Mandiri · Lihat proyek →</small></div>
+  <a class="pc rv" href="#daftar-pekerjaan" data-tab="das" style="--im:var(--img-1);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-leaf"/></svg></div><h3>Rehabilitasi DAS</h3><p>Pengawasan dan penanaman rehabilitasi DAS untuk perusahaan tambang dan BPDASHL.</p><small>KBLI 02409 · Lihat proyek →</small></a>
+  <a class="pc rv" href="#daftar-pekerjaan" data-tab="rhl" style="--im:var(--img-2);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-seed"/></svg></div><h3>Penanaman & Pemeliharaan RHL</h3><p>Rencana teknis, penanaman (P0), dan pemeliharaan (P1) hingga ribuan hektar.</p><small>KBLI 02409 · Lihat proyek →</small></a>
+  <a class="pc rv" href="#daftar-pekerjaan" data-tab="rek" style="--im:var(--img-3);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-pick"/></svg></div><h3>Reklamasi Pascatambang</h3><p>Penanaman, pemeliharaan, dan penilaian keberhasilan reklamasi area bekas tambang.</p><small>KBLI 09900 · Lihat proyek →</small></a>
+  <a class="pc rv" href="#daftar-pekerjaan" data-tab="rek" style="--im:var(--img-4);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-wave"/></svg></div><h3>Pemulihan Mangrove</h3><p>Penanaman dan pemulihan ekosistem mangrove bersama Taman Nasional Kutai.</p><small>Pupuk Kaltim · Lihat proyek →</small></a>
+  <a class="pc rv" href="#legalitas" style="--im:var(--img-5);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-leaf"/></svg></div><h3>Pembibitan & Perbenihan</h3><p>Bibit kehutanan, hortikultura, dan kebun benih Gaharu bersertifikat 1 Ha.</p><small>KBLI 02140 · Lihat sertifikat →</small></a>
+  <a class="pc rv" href="#daftar-pekerjaan" data-tab="rhl" style="--im:var(--img-6);--fb:linear-gradient(135deg,#1d3a66,#0a1a33)"><div class="circ"><svg class="ic"><use href="#i-map"/></svg></div><h3>Geotagging & GIS</h3><p>Pemetaan dan geotagging 100% tanaman rehabilitasi dengan dukungan tim GIS.</p><small>Indominco Mandiri · Lihat proyek →</small></a>
  </div>
 </div></section>
 
 <section id="klien" style="padding:64px 0"><div class="wrap">
  <div class="eb">Klien & Mitra</div><h2>Dipercaya perusahaan tambang dan instansi.</h2>
- <div class="mq" id="mq"><div class="logos" id="lg"><span class="lc"><span class="lb2"><img src="foto/mitra/imm.png" alt="Logo PT Indominco Mandiri" loading="lazy" decoding="async"></span><small>PT Indominco Mandiri</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/kideco.png" alt="Logo PT Kideco Jaya Agung" loading="lazy" decoding="async"></span><small>PT Kideco Jaya Agung</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/pupuk-kaltim.png" alt="Logo PT Pupuk Kaltim" loading="lazy" decoding="async"></span><small>PT Pupuk Kaltim</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/bpdashl-kemenhut.png" alt="Logo BPDASHL Mahakam Berau" loading="lazy" decoding="async"></span><small>BPDASHL Mahakam Berau</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/gunung-bara-utama.png" alt="Logo PT Gunung Bara Utama" loading="lazy" decoding="async"></span><small>PT Gunung Bara Utama</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/dishut-kaltim.png" alt="Logo Dinas Kehutanan Prov. Kaltim" loading="lazy" decoding="async"></span><small>Dinas Kehutanan Prov. Kaltim</small></span></div></div>
+ <div class="mq" id="mq"><div class="logos" id="lg"><span class="lc"><span class="lb2"><img src="foto/mitra/imm.png" alt="Logo PT Indominco Mandiri" loading="lazy" decoding="async"></span><small>PT Indominco Mandiri</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/kideco.png" alt="Logo PT Kideco Jaya Agung" loading="lazy" decoding="async"></span><small>PT Kideco Jaya Agung</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/pupuk-kaltim.png" alt="Logo PT Pupuk Kaltim" loading="lazy" decoding="async"></span><small>PT Pupuk Kaltim</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/bpdashl-kemenhut.png" alt="Logo BPDASHL Mahakam Berau" loading="lazy" decoding="async"></span><small>BPDASHL Mahakam Berau</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/gunung-bara-utama.png" alt="Logo PT Gunung Bara Utama" loading="lazy" decoding="async"></span><small>PT Gunung Bara Utama</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/dishut-kaltim.png" alt="Logo Dinas Kehutanan Prov. Kaltim" loading="lazy" decoding="async"></span><small>Dinas Kehutanan Prov. Kaltim</small></span><span class="lc"><span class="lb2"><img src="foto/mitra/dewata-sawit-nusantara.png" alt="Logo PT Dewata Sawit Nusantara" loading="lazy" decoding="async"></span><small>PT Dewata Sawit Nusantara</small></span></div></div>
 </div></section>
 
 <section id="proyek" class="alt"><div class="wrap">
  <div class="eb">Portofolio & Studi Kasus</div><h2>Proyek unggulan.</h2>
  <div class="cs">
-  <div class="c rv"><span class="tag">Sedang Berjalan · 2026</span><div class="big">3.999 Ha</div><h3>Geotagging 100% Tanaman Rehabilitasi DAS</h3><p>PT Indominco Mandiri, Taman Nasional Kutai.</p></div>
+  <div class="c rv"><span class="tag">Sedang Berjalan · 2026</span><div class="big">3.991 Ha</div><h3>Geotagging 100% Tanaman Rehabilitasi DAS</h3><p>PT Indominco Mandiri, Taman Nasional Kutai.</p></div>
   <div class="c rv"><span class="tag">Sedang Berjalan · 2025</span><div class="big">1.016 Ha</div><h3>Rantek dan Penanaman (P0) Rehabilitasi DAS</h3><p>PT Gunung Bara Utama, KPHP Belayan & Damai.</p></div>
   <div class="c rv"><span class="tag ok">Selesai · 2023</span><div class="big">500 Ha</div><h3>Penilaian Keberhasilan Reklamasi Pascatambang</h3><p>PT Indominco Mandiri, Area Reklamasi IMM.</p></div>
  </div>
- <h3>Daftar pekerjaan lengkap</h3>
+ <h3 id="daftar-pekerjaan" style="scroll-margin-top:92px">Daftar pekerjaan lengkap</h3>
  <div class="tabs" id="tabs"><button class="on" data-t="das">Pengawasan DAS</button><button data-t="rhl">Penanaman & Pemeliharaan RHL</button><button data-t="rek">Reklamasi & Mangrove</button></div>
  <div class="tw"><table><thead><tr><th>Pekerjaan</th><th>Pemberi Kerja</th><th>Lokasi</th><th>Tahun</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
 </div></section>
@@ -309,24 +313,14 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}footer a{te
 <section id="legalitas"><div class="wrap">
  <div class="eb">Legalitas & Sertifikasi</div><h2>Resmi, bersertifikat, siap tender.</h2>
  <div class="lg" style="margin-top:28px">
-  <div class="c rv"><h3>IUJP Pertambangan</h3><p>Izin Usaha Jasa Pertambangan, KBLI 09900.</p><b>No. 91203065200270004</b></div>
-  <div class="c rv"><h3>Standar Pengadaan Bibit</h3><p>Pengadaan dan pengedaran bibit tanaman hutan.</p><b>No. 91203065200270007</b></div>
-  <div class="c rv"><h3>Sertifikat Pohon Induk</h3><p>Sumber benih tanaman hutan, Gaharu 1 Ha.</p><b>SF.92/BPTH.WI/SET/DAS.2/SB/6/2024</b></div>
-  <div class="c rv"><h3>Pengedar Benih Hortikultura</h3><p>Kompetensi dari UPTD PSBTPH Prov. Kaltim.</p><b>No. 194/CV/KTM/09.2025</b></div>
-  <div class="c rv"><h3>Rekanan Pupuk Indonesia</h3><p>Lulus bidang K3 & LH dan Harian Lingkungan.</p><b>ProcureX 00038497</b></div>
-  <div class="c rv"><h3>BPJS Ketenagakerjaan</h3><p>JKK, JKM, JHT, dan Jaminan Pensiun.</p><b>NPP 19120732</b></div>
+  <div class="c rv"><h3>IUJP Pertambangan</h3><p>Izin Usaha Jasa Pertambangan, KBLI 09900.</p></div>
+  <div class="c rv"><h3>Standar Pengadaan Bibit</h3><p>Pengadaan dan pengedaran bibit tanaman hutan.</p></div>
+  <div class="c rv"><h3>Sertifikat Pohon Induk</h3><p>Sumber benih tanaman hutan, Gaharu 1 Ha.</p></div>
+  <div class="c rv"><h3>Pengedar Benih Hortikultura</h3><p>Kompetensi dari UPTD PSBTPH Prov. Kaltim.</p></div>
+  <div class="c rv"><h3>Rekanan Pupuk Indonesia</h3><p>Lulus bidang K3 & LH dan Harian Lingkungan.</p></div>
+  <div class="c rv"><h3>BPJS Ketenagakerjaan</h3><p>JKK, JKM, JHT, dan Jaminan Pensiun.</p></div>
  </div>
- <div class="two">
-  <div class="box"><h3>Data Administrasi</h3><ul>
-   <li>NPWP: 85.066.740.3-722.000</li><li>NIB: 9120306520027 (Berbasis Risiko)</li><li>SIUP & TDP: terdaftar 9 Juli 2018</li>
-   <li>Akta Pendirian No. 01, 04 Juni 2018, Notaris Silvanus Deddy Nugroho, S.H., M.Kn.</li>
-   <li>Perubahan 1 No. 05, 04 Feb 2019, Notaris Noni Mariance Palit, S.H., M.Kn.</li>
-   <li>Perubahan 2 No. 09, 18 Feb 2022, Notaris Johny Marthen Londong, S.H., M.Kn.</li></ul></div>
-  <div class="box"><h3>Pengurus & Tim Inti</h3>
-   <div class="pr">Direktur Utama<span>Ernawati</span></div><div class="pr">Direktur / Wakil Direktur<span>Fanny Octaviani</span></div><div class="pr">Komisaris<span>Agus Widodo</span></div>
-   <div class="pr">Penanggung Jawab Operasional<span>Muhammad Karno, S.H., M.Ling.</span></div><div class="pr">Koordinator Kegiatan<span>Ady Handoko, A.Md</span></div><div class="pr">Koordinator Pengawas<span>Valentino Agung</span></div>
-   <div class="pr">Ahli Rehabilitasi Hutan & Reklamasi<span>Dr. Liris Lis Komara, S.Hut., M.Si.</span></div><div class="pr">Tim GIS & Nursery<span>6 personel</span></div></div>
- </div>
+ <p class="sub" style="margin-top:22px;max-width:none;font-size:.86rem">Dokumen legalitas lengkap tersedia atas permintaan resmi melalui email <a href="mailto:adhyastasylvajaya@gmail.com" style="color:var(--navy);font-weight:600">adhyastasylvajaya@gmail.com</a>.</p>
 </div></section>
 
 <section id="kontak" class="alt"><div class="wrap">
@@ -337,19 +331,17 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}footer a{te
    <div class="r"><label>Email<input type="email" name="email" autocomplete="email"></label><label>Layanan
     <select name="svc"><option>Rehabilitasi DAS</option><option>Penanaman & Pemeliharaan RHL</option><option>Reklamasi Pascatambang</option><option>Pemulihan Mangrove</option><option>Pembibitan & Perbenihan</option><option>Geotagging & GIS</option><option>Lainnya</option></select></label></div>
    <label>Pesan<textarea name="msg" required placeholder="Lokasi, luas area, dan kebutuhan pekerjaan"></textarea></label>
-   <button class="btn" type="submit">Kirim via WhatsApp →</button>
-   <small style="color:var(--mut)">Tombol ini membuka WhatsApp dengan pesan yang sudah terisi.</small>
+   <button class="btn" type="submit">Kirim via Email →</button>
+   <small style="color:var(--mut)">Tombol ini membuka aplikasi email dengan pesan yang sudah terisi.</small>
   </form>
   <div class="info">
    <div class="row"><svg class="ic"><use href="#i-pin"/></svg><div><b>Alamat</b><span>Jl. Padat Karya Gg. Sa'aludin RT.48 Blok A No. 10, Loa Bakung, Sungai Kunjang, Samarinda, Kalimantan Timur</span></div></div>
-   <div class="row"><svg class="ic"><use href="#i-phone"/></svg><div><b>Telepon / WhatsApp</b><span><a href="https://wa.me/6282125253335">0821-2525-3335</a></span></div></div>
    <div class="row"><svg class="ic"><use href="#i-mail"/></svg><div><b>Email</b><span><a href="mailto:adhyastasylvajaya@gmail.com">adhyastasylvajaya@gmail.com</a></span></div></div>
    <iframe class="map" loading="lazy" title="Lokasi kantor ASJ" src="https://www.google.com/maps?q=Jl.+Padat+Karya+Gg.+Sa%27aludin+Loa+Bakung+Samarinda&output=embed"></iframe>
   </div>
  </div>
 </div></section>
 
-<div class="cta"><div class="wrap"><div><h2>Bersama Membangun Masa Depan yang Lebih Hijau</h2><p>Kami siap bermitra untuk proyek rehabilitasi dan reklamasi Anda.</p></div><a class="btn" href="#kontak">Hubungi Kami →</a></div></div>
 </main>
 
 <footer><div class="wrap">
@@ -357,11 +349,10 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}footer a{te
   <div><img src="logo.png" alt="Logo CV Adhyasta Sylva Jaya" width="64" height="64" style="border-radius:50%;background:#fff;margin-bottom:12px"><h4 style="color:#05a001;font-size:1.05rem;letter-spacing:.05em">CV ADHYASTA SYLVA JAYA</h4><p>Mitra strategis solusi kehutanan berkelanjutan dan restorasi lingkungan di Kalimantan Timur.</p></div>
   <div><h4>Navigasi</h4><ul><li><a href="#tentang">Tentang Kami</a></li><li><a href="#layanan">Layanan</a></li><li><a href="#klien">Klien</a></li><li><a href="#proyek">Portofolio</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#legalitas">Legalitas</a></li><li><a href="#kontak">Kontak</a></li></ul></div>
   <div><h4>Layanan</h4><ul><li>Rehabilitasi DAS</li><li>Penanaman & RHL</li><li>Reklamasi Pascatambang</li><li>Mangrove</li><li>Pembibitan</li><li>Geotagging & GIS</li></ul></div>
-  <div><h4>Kontak</h4><ul><li>Loa Bakung, Samarinda, Kaltim</li><li><a href="https://wa.me/6282125253335">0821-2525-3335</a></li><li><a href="mailto:adhyastasylvajaya@gmail.com">adhyastasylvajaya@gmail.com</a></li></ul></div>
+  <div><h4>Kontak</h4><ul><li>Loa Bakung, Samarinda, Kaltim</li><li><a href="mailto:adhyastasylvajaya@gmail.com">adhyastasylvajaya@gmail.com</a></li></ul></div>
  </div>
  <div class="fb"><span>© <span id="y"></span> CV Adhyasta Sylva Jaya. Hak cipta dilindungi.</span></div>
 </div></footer>
-<a class="wa" id="wab" href="https://wa.me/6282125253335">💬 WhatsApp</a>
 <button class="top" id="topb" aria-label="Kembali ke atas">↑</button>
 
 <script>
@@ -376,16 +367,19 @@ rhl:[["Penanaman & Pemeliharaan RHL Rawan Bencana Gn. Hantu (342 Ha)","BPDASHL M
 ["Penyusunan Rencana Teknis (Rantek) Penanaman (1.016 Ha)","PT Gunung Bara Utama","KPHP Belayan & Damai","2025",S],
 ["Penanaman (P0) Rehabilitasi DAS (1.016 Ha)","PT Gunung Bara Utama","KPHP Belayan & Damai","2025",R],
 ["Pengadaan Bibit Tanaman Penghijauan Lingkungan","Dinas Kehutanan Prov. Kaltim","Loa Janan Ilir","2025",S],
-["Geotagging 100% Tanaman Rehabilitasi DAS (3.999 Ha)",P,TN,"2026",R]],
+["Geotagging 100% Tanaman Rehabilitasi DAS (3.991 Ha)",P,TN,"2026",R]],
 rek:[["Pembuatan Petak Ukur (PU) Pada Area Reklamasi",P,"Area Reklamasi IMM","2022",S],
 ["Penanaman Sisipan, Pemeliharaan dan Penilaian Keberhasilan Reklamasi Pasca Tambang (500 Ha)",P,"Area Reklamasi IMM","2023",S],
 ["Penanaman (P0) Reklamasi Hutan Area Bekas Tambang (50 Ha)","PT Kedap Sayaaq","Area Reklamasi PT KS","2023",S],
 ["Pemeliharaan (P1) Reklamasi Hutan Area Bekas Tambang (50 Ha)","PT Kedap Sayaaq","Area Reklamasi PT KS","2025",S],
 ["Penanaman Mangrove Intensif (10 Ha)","PT. Pupuk Kaltim",TN,"2024",S],
-["Pemulihan Ekosistem Mangrove Kerjasama TN Kutai (60 Ha)","PT. Pupuk Kaltim",TN,"2025",R],
+["Pemulihan Ekosistem Mangrove Kerjasama TN Kutai (60 Ha)","PT. Pupuk Kaltim",TN,"2025",S],
 ["Pelaksana EO Serah Terima Rehabilitasi DAS","PT Kideco Jaya Agung",TN,"2024",S]]};
 function show(k){document.getElementById("rows").innerHTML=D[k].map(function(r){return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td><td>"+r[3]+"</td><td><span class='pill "+(r[4]==S?"ok":"run")+"'>"+r[4]+"</span></td></tr>"}).join("")}
-document.getElementById("tabs").onclick=function(e){var t=e.target.dataset.t;if(!t)return;[].forEach.call(this.children,function(b){b.classList.toggle("on",b===e.target)});show(t)};
+var tabsEl=document.getElementById("tabs");
+function openTab(t){if(!t||!D[t])return;[].forEach.call(tabsEl.children,function(b){b.classList.toggle("on",b.dataset.t===t)});show(t)}
+tabsEl.onclick=function(e){openTab(e.target.dataset.t)};
+document.querySelectorAll(".pc[data-tab]").forEach(function(a){a.addEventListener("click",function(){openTab(a.dataset.tab)})});
 show("das");
 /* ===== GALERI: taruh foto di folder foto/galeri/ lalu isi daftar ini (f = nama file) ===== */
 (function(){var hv=document.getElementById("hv"),sl=[].slice.call(hv.querySelectorAll(".hs")),dots=document.getElementById("hdots"),hero=hv.parentNode,cur=0,busy=false,paused=false,timer=null,
@@ -501,11 +495,11 @@ var G=[
  [].slice.call(lg.children).forEach(function(c){var d=c.cloneNode(true);d.setAttribute("aria-hidden","true");lg.appendChild(d)});lg.classList.add("go");document.getElementById("mq").classList.add("run")})();
 var n=0;for(var k in D)n+=D[k].length;document.getElementById("sN").textContent=n;
 document.getElementById("y").textContent=new Date().getFullYear();
-document.getElementById("f").onsubmit=function(e){e.preventDefault();var f=e.target,t="Halo CV Adhyasta Sylva Jaya, saya "+f.nama.value+(f.pt.value?" dari "+f.pt.value:"")+".\nLayanan: "+f.svc.value+"\n"+f.msg.value+(f.email.value?"\nEmail: "+f.email.value:"");window.open("https://wa.me/6282125253335?text="+encodeURIComponent(t),"_blank","noopener")};
+document.getElementById("f").onsubmit=function(e){e.preventDefault();var f=e.target,s="Permintaan Informasi - "+f.svc.value+(f.pt.value?" ("+f.pt.value+")":""),t="Halo CV Adhyasta Sylva Jaya,\n\nNama: "+f.nama.value+(f.pt.value?"\nPerusahaan / Instansi: "+f.pt.value:"")+(f.email.value?"\nEmail: "+f.email.value:"")+"\nLayanan: "+f.svc.value+"\n\nPesan:\n"+f.msg.value;location.href="mailto:adhyastasylvajaya@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(t)};
 var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
 document.querySelectorAll(".rv").forEach(function(e){io?io.observe(e):e.classList.add("in")});
-var wb=document.getElementById("wab"),tb=document.getElementById("topb"),ls=[].slice.call(document.querySelectorAll("#menu a:not(.btn)"));
-addEventListener("scroll",function(){tb.classList.toggle("show",scrollY>700);wb.classList.toggle("show",scrollY>500);var c="#top";ls.forEach(function(l){var s=document.querySelector(l.getAttribute("href"));if(s&&s.getBoundingClientRect().top<120)c=l.getAttribute("href")});ls.forEach(function(l){l.classList.toggle("act",l.getAttribute("href")==c)})},{passive:true});
+var tb=document.getElementById("topb"),ls=[].slice.call(document.querySelectorAll("#menu a:not(.btn)"));
+addEventListener("scroll",function(){tb.classList.toggle("show",scrollY>700);var c="#top";ls.forEach(function(l){var s=document.querySelector(l.getAttribute("href"));if(s&&s.getBoundingClientRect().top<120)c=l.getAttribute("href")});ls.forEach(function(l){l.classList.toggle("act",l.getAttribute("href")==c)})},{passive:true});
 tb.onclick=function(){scrollTo({top:0,behavior:"smooth"})};
 var m=document.getElementById("menu");document.getElementById("tgl").onclick=function(){m.classList.toggle("open")};m.onclick=function(){m.classList.remove("open")};
 </script>
